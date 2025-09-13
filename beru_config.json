@@ -1,0 +1,18 @@
+{
+  "auto_start_vision": false,
+  "auto_start_brain": true,
+  "auto_start_automation": true,
+  "auto_launch_gui": true,
+  "enable_debug": false,
+  "camera_index": 0,
+  "voice_enabled": true,
+  "learning_enabled": true,
+  "vision_processing_interval": 2,
+  "brain_save_interval": 30,
+  "system_monitor_interval": 15,
+  "max_visual_memories": 100,
+  "max_brain_memories": 10000,
+  "face_detection_confidence": 0.5,
+  "voice_rate": 180,
+  "voice_volume": 0.9
+}
